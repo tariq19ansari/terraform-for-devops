@@ -1,0 +1,7 @@
+Need to have larger files here
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
